@@ -243,7 +243,7 @@ Türkiye'deki açık kaynak inşaat ve altyapı mühendisliği çalışmaları h
 Bu liste aşağıdakileri bilerek tekrarlamaz. Komşu kapsamlar için onlara göz atın.
 
 - [awesome-civil-engineering](https://github.com/QuantumNovice/awesome-civil-engineering#readme) - SAP2000, Revit ve Civil 3D gibi ticari yazılımları da içeren çok daha geniş bir liste. Açık kaynak araçlarla sınırlı değilseniz kullanışlıdır.
-- [Awesome-AECO](https://github.com/osama-ata/Awesome-AECO#readme) - Açık kaynak odaklı, BIM, CAD ve akıllı bina araçlarında güçlü. Deprem mühendisliğini, yapı sağlığı izlemeyi veya veri setlerini kapsamaz.
+- [Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO#readme) - Açık kaynak odaklı, BIM, CAD ve akıllı bina araçlarında güçlü. Deprem mühendisliğini, yapı sağlığı izlemeyi veya veri setlerini kapsamaz.
 - [Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial#readme) - Çok büyük, genel amaçlı bir coğrafi liste, inşaat mühendisliğiyle sınırlı değildir.
 - [awesome-gis](https://github.com/sshuair/awesome-gis#readme) - Bir başka geniş, genel GIS listesi.
 
