@@ -242,7 +242,7 @@ Open source civil and infrastructure engineering activity in Turkiye is still sc
 This list intentionally does not duplicate the following. Check them out for adjacent scope.
 
 - [awesome-civil-engineering](https://github.com/QuantumNovice/awesome-civil-engineering#readme) - Much broader list that also includes commercial software such as SAP2000, Revit and Civil 3D. Useful if you are not restricted to open source tools.
-- [Awesome-AECO](https://github.com/osama-ata/Awesome-AECO#readme) - Open source focused, strong on BIM, CAD and smart building tooling. Does not cover earthquake engineering, structural health monitoring or datasets.
+- [Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO#readme) - Open source focused, strong on BIM, CAD and smart building tooling. Does not cover earthquake engineering, structural health monitoring or datasets.
 - [Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial#readme) - Very large general purpose geospatial list, not scoped to civil engineering.
 - [awesome-gis](https://github.com/sshuair/awesome-gis#readme) - Another broad, general GIS list.
 
