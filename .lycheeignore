@@ -1,0 +1,3 @@
+# FHWA LTPP InfoPave has been timing out from CI since 2026-12-01.
+# Remove this entry once https://infopave.fhwa.dot.gov/ responds again.
+^https://infopave\.fhwa\.dot\.gov
