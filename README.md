@@ -1,10 +1,15 @@
-# Awesome Digital Civil Engineering [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<h1 align="center">
+	<a href="https://en.wikipedia.org/wiki/Civil_engineering"><img src="media/social-preview.png" width="640" alt="Awesome Digital Civil Engineering"></a>
+	<br>
+	<br>
+	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+</h1>
 
-A curated list of open source tools, libraries, datasets and projects at the intersection of civil and infrastructure engineering, structural and geotechnical engineering, water and hydraulics, geospatial analysis, reality capture, BIM and digital twins. Global projects, plus a dedicated section for Turkiye.
+> Software and data for designing, analyzing and monitoring civil infrastructure.
+
+Open source tools, libraries and datasets for structural and geotechnical engineering, earthquake engineering, water and hydraulics, geospatial analysis, reality capture, BIM and digital twins. Global projects, plus a dedicated section for Turkiye.
 
 English | [Türkçe](README.tr.md)
-
-![Overview of the open source digital civil engineering list](media/social-preview.png)
 
 **Inclusion criteria:** every project listed here must be open source, or have its source or content publicly available with any license restriction stated in its entry. It must be relevant to civil or infrastructure engineering (or a directly adjacent discipline such as geospatial analysis or earthquake engineering) and maintained or documented well enough that a newcomer can tell what it does and how to run it.
 
@@ -81,11 +86,9 @@ English | [Türkçe](README.tr.md)
 
 - [pyOMA2](https://github.com/dagghe/pyOMA2#readme) - Operational modal analysis in Python, extracts natural frequencies, damping ratios and mode shapes from ambient vibration data. Actively maintained successor to the original PyOMA. Python, MIT.
 - [koma](https://github.com/knutankv/koma#readme) - Operational modal analysis toolbox built for and used in real bridge and civil structure monitoring research. Python, MIT.
-- [OpenModal](https://github.com/openmodal/OpenModal#readme) - Desktop application for experimental modal analysis with a full GUI. Not actively maintained since 2021, but still one of the few complete open source EMA tools. Python, GPL-3.0.
 - [SDyPy](https://github.com/sdypy/sdypy#readme) - Umbrella package for structural dynamics in Python that bundles modal analysis, frequency response and excitation tools under one namespace. Python, MIT.
 - [pyEMA](https://github.com/ladisk/pyEMA#readme) - Experimental and operational modal analysis from measured frequency response functions, using the LSCF and LSFD methods. Python, MIT.
 - [pyidi](https://github.com/ladisk/pyidi#readme) - Identifies displacements from high speed camera footage, a base for camera based vibration measurement of structures. Python, MIT.
-- [structural_health_monitoring](https://github.com/MarcoParola/structural_health_monitoring#readme) - Vibration-based structural damage localisation using IoT sensor data and machine learning, including autoencoder and convolutional models. Python, MIT.
 - [FAT-SM](https://github.com/FAT-SM/App#readme) - Fatigue assessment tool for structural monitoring with stress-time processing, rainflow cycle counting, Miner's-rule damage accumulation and remaining fatigue life prediction. C++, GPL-3.0.
 - [munich-bridge-data](https://github.com/imcs-compsim/munich-bridge-data#readme) - Visualisation and analysis routines for real test-bridge sensor data, with sample acceleration, strain, force and inclination measurements and preprocessing tools. Python, MIT.
 - [BridgeScan-SHM](https://github.com/okimsz/BridgeScan-SHM#readme) - Real-time bridge structural health monitoring dashboard with telemetry ingestion, anomaly detection, historical sensor-data storage, WebSocket alerts and an edge inference pipeline. States MIT in its README but has no license file. TypeScript, MIT.
@@ -174,7 +177,6 @@ This category is still thin compared to the rest of the list. If you know of a m
 
 ## AI and Machine Learning for Civil Engineering
 
-- [xView2 baseline](https://github.com/DIUx-xView/xView2_baseline#readme) - Baseline localization and damage classification models for the xView2 building damage assessment challenge, using satellite imagery from before and after a disaster. Python, BSD-3-Clause.
 - [BRAILS++](https://github.com/NHERI-SimCenter/BrailsPlusPlus#readme) - NHERI SimCenter framework that builds regional building and infrastructure inventories from satellite and street level imagery using deep learning. Python, BSD-3-Clause.
 - [RoadDamageDetector](https://github.com/sekilab/RoadDamageDetector#readme) - Road damage datasets from several countries with trained detection models for cracks and potholes in smartphone imagery. Python, MIT.
 - [segment-geospatial](https://github.com/opengeos/segment-geospatial#readme) - Applies the Segment Anything Model to satellite and aerial imagery, useful for extracting buildings, roads and other features. Python, MIT.
@@ -217,8 +219,6 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [Automating GIS Processes](https://github.com/Automating-GIS-processes/site#readme) - University of Helsinki course on geospatial analysis in Python, with lessons and exercises as notebooks. MIT.
 - [Geocomputation with Python](https://github.com/geocompx/geocompy#readme) - Open book on working with vector and raster geographic data in Python. Noncommercial use only. CC-BY-NC-SA-4.0.
 - [OpenSeesPy-Tutorials](https://github.com/Ashim-Paudel/OpenSeesPy-Tutorials#readme) - Documented Python tutorials for structural dynamics and earthquake engineering, covering eigen/modal analysis, time-history analysis, pushover, nonlinear analysis and structural modeling. MIT.
-- [Response_spectra](https://github.com/lviens/Response_spectra#readme) - Python and MATLAB examples for computing response spectra from earthquake ground-motion records, including real KiK-net data from the 2011 Tohoku-Oki earthquake. MIT.
-- [ifcopenshell-notebooks](https://github.com/jakob-beetz/ifcopenshell-notebooks#readme) - Interactive Jupyter notebooks for learning IFC processing with IfcOpenShell, covering IFC documentation, model creation and modification, import/export and IFC internals. MIT.
 
 Open course material for earthquake engineering, structural dynamics and BIM is still growing here. If you know of a documented, openly licensed resource, pull requests are welcome.
 
@@ -229,13 +229,10 @@ Open source civil and infrastructure engineering activity in Turkiye is still sc
 - [Turkiye Deprem Verisi](https://github.com/Ayberkrk/turkiye-deprem-verisi#readme) - Compiled, open earthquake dataset for Turkiye with real waveforms and ground motion parameters (PGA, PGV, Vs30), built for reproducible seismic research rather than live alerting. Python, MIT.
 - [turkiye-heat-risk](https://github.com/Ayberkrk/turkiye-heat-risk#readme) - City-independent urban heat-risk pipeline using Landsat temperature data, OpenStreetMap roads, and demographic data to calculate a street-level heat sensitivity index. Supports Izmir, Eskisehir, and Sanliurfa. Python, MIT.
 - [cauren](https://github.com/Ayberkrk/cauren#readme) - Explainable risk diagnostics for civil infrastructure anomaly detection combined with physics based reasoning, trained on real FHWA bridge inspection data. Python, Apache-2.0.
-- [afet-org](https://github.com/acikyazilimagi/afet-org#readme) - Part of the wider [acikyazilimagi](https://github.com/acikyazilimagi) organization, the largest civic tech response to the February 2023 earthquakes. Dozens of repositories covering earthquake relief logistics, needs matching and volunteer coordination. Mostly disaster response tooling rather than structural engineering, but the largest and most active open source cluster to come out of a Turkish earthquake. Apache-2.0.
 - [AFAD TADAS EQ Record Processing](https://github.com/DemirAydin/AFAD-TADAS-EQ-Record-Processing#readme) - Processes strong ground motion records from AFAD's Turkish Accelerometric Database and Analysis System (TADAS). A genuinely engineering focused use of Turkish open seismic data. Python, MIT.
-- [TSC2018_Design](https://github.com/muhammedsural/TSC2018_Design#readme) - Python package for the Turkish Building Earthquake Code (TBDY 2018) and TS500, covers design spectra, confined concrete models and column confinement design. Last updated in 2024. Python, MIT.
 - [sap2000-tbdy2018](https://github.com/krmsari/sap2000-tbdy2018#readme) - Open source Windows application that generates parametric SAP2000 models following TS500 and TBDY 2018. The tool is open, SAP2000 itself is commercial. C#, MIT.
 - [2023-Turkey-EQ](https://github.com/yunjunz/2023-Turkey-EQ#readme) - Notebooks and data for the coseismic ground deformation of the 2023 Kahramanmaras earthquake from ALOS-2, LuTan-1 and Sentinel-1 radar imagery. Python, Apache-2.0.
 - [kandilli-rasathanesi-api](https://github.com/orhanayd/kandilli-rasathanesi-api#readme) - Free, actively maintained API that merges Kandilli Observatory and AFAD earthquake data with real time feeds, GeoJSON output and filtering by city or proximity. The most maintained of the many AFAD and Kandilli data wrapper projects. The source is public under a custom license that forbids commercial use without permission. JavaScript, Custom.
-- [tdvms_py](https://github.com/rdno/tdvms_py#readme) - Small Python script to request continuous seismic waveform data from AFAD's TDVMS network, useful as a building block for seismology and site response research. Python, GPL-3.0.
 
 ## Related Awesome Lists
 
@@ -257,3 +254,7 @@ Thanks to everyone who has contributed:
 </a>
 
 Looking for a place to start? The [good first issues](https://github.com/Ayberkrk/awesome-digital-civil-engineering/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) list sections that need more entries.
+
+## Footnotes
+
+Projects that are no longer maintained but remain useful references in their niche are listed separately in [unmaintained.md](unmaintained.md).
