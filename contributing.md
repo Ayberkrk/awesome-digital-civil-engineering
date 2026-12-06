@@ -6,7 +6,7 @@ Thanks for considering a contribution. Before opening a pull request, please che
 2. **Relevant.** The project must be directly relevant to civil or infrastructure engineering, or to a discipline this list already covers (structural analysis, design code and calculation tools, earthquake engineering, geotechnical engineering, structural health monitoring, BIM, CAD and parametric modeling, digital twins, point clouds and photogrammetry, geospatial analysis, water and hydraulics, urban and infrastructure analytics, construction focused AI and ML, climate and resilience, open datasets used in these fields, or open learning resources for them).
 3. **Documented and usable.** At minimum, the README must explain what the project does and how to install or run it. A research code dump with no explanation will not be merged.
 4. **Not a duplicate.** Search the existing list first. If a very similar project already exists, explain in the PR description why the new one is a better fit or a meaningful addition.
-5. **Maintained, or clearly still useful.** Actively maintained projects are preferred. An unmaintained project can still be included if it remains the best or only open source option for its niche, note this in your PR description.
+5. **Maintained.** The main list only includes maintained projects. An unmaintained project that remains the best or only open source option for its niche goes in [unmaintained.md](unmaintained.md) instead; explain why in your PR description. Datasets in Open Datasets are exempt, since a published dataset rarely needs updates.
 
 ## Evidence for proposed entries
 

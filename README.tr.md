@@ -1,10 +1,15 @@
-# Awesome Digital Civil Engineering [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<h1 align="center">
+	<a href="https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat_m%C3%BChendisli%C4%9Fi"><img src="media/social-preview.png" width="640" alt="Awesome Digital Civil Engineering"></a>
+	<br>
+	<br>
+	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+</h1>
+
+> İnşaat altyapısını tasarlamak, analiz etmek ve izlemek için yazılım ve veri.
+
+Yapı ve geoteknik mühendisliği, deprem mühendisliği, su ve hidrolik, coğrafi analiz, gerçeklik yakalama, BIM ve dijital ikiz alanlarında açık kaynak araçlar, kütüphaneler ve veri setleri. Dünya genelindeki projelere ek olarak Türkiye için ayrı bir bölüm içerir.
 
 [English](README.md) | Türkçe
-
-![Açık kaynak dijital inşaat mühendisliği listesine genel bakış](media/social-preview.png)
-
-İnşaat ve altyapı mühendisliği, yapı ve geoteknik mühendisliği, su ve hidrolik, coğrafi analiz, gerçeklik yakalama, BIM ve dijital ikiz alanlarının kesişimindeki açık kaynak araçların, kütüphanelerin, veri setlerinin ve projelerin derlenmiş listesi. Dünya genelindeki projelere ek olarak Türkiye için ayrı bir bölüm içerir.
 
 **Listeye alınma ölçütleri:** burada yer alan her proje açık kaynak olmalı ya da kaynağı veya içeriği herkese açık olup lisans kısıtı girişinde belirtilmelidir. Proje ayrıca inşaat veya altyapı mühendisliğiyle (ya da coğrafi analiz, deprem mühendisliği gibi doğrudan komşu bir disiplinle) ilgili olmalı ve yeni başlayan birinin ne yaptığını ve nasıl çalıştırılacağını anlayabileceği kadar bakımlı veya belgelenmiş olmalıdır.
 
@@ -46,6 +51,7 @@ Bu dosya [README.md](README.md) dosyasının çevirisidir. İkisi arasında fark
 - [CalculiX](https://www.calculix.de/) - Doğrusal ve doğrusal olmayan yapısal, dinamik ve ısıl analiz için ücretsiz sonlu eleman paketi, Abaqus uyumlu girdi biçimi kullanır.
 - [SfePy](https://github.com/sfepy/sfepy#readme) - Python'da basit sonlu elemanlar, yapısal, mekanik ve bağlaşık fizik problemleri için genel amaçlı bir çözücü. Python, BSD-3-Clause.
 - [DOLFINx](https://github.com/FEniCS/dolfinx#readme) - FEniCS projesinin hesaplama çekirdeği, kısmi diferansiyel denklemleri üst düzey bir Python veya C++ arayüzünden sonlu eleman yöntemiyle çözer. C++, LGPL-3.0.
+- [AgentFEM](https://github.com/haoming-luo/agentfem#readme) - Yapısal, ısıl ve titreşim analizleri için FEniCSx tabanlı sonlu eleman iş akışları; düzenlenebilir Python modelleri, çalıştırma öncesi kontroller ve kayıt altına alınan sonuçlar sunar. Komut satırı arayüzü hem araştırmacıları hem de yapay zeka ajanlarını destekler; hesaplama için yerel bir bilimsel çalışma ortamı gerekir. Python, Apache-2.0.
 - [Kratos Multiphysics](https://github.com/KratosMultiphysics/Kratos#readme) - CIMNE tarafından geliştirilen paralel çoklu fizik çatısı, yapısal, jeomekanik, akışkan ve akışkan yapı etkileşimi uygulamalarıyla. C++, BSD-4-Clause.
 - [XC](https://github.com/xcfem/xc#readme) - Özellikle inşaat mühendisliği yapıları için yazılmış sonlu eleman paketi, beton ve çelik elemanlar için yönetmelik kontrol rutinleri içerir. C++, GPL-3.0.
 
@@ -82,11 +88,9 @@ Bu dosya [README.md](README.md) dosyasının çevirisidir. İkisi arasında fark
 
 - [pyOMA2](https://github.com/dagghe/pyOMA2#readme) - Python'da operasyonel modal analiz, ortam titreşimi verisinden doğal frekansları, sönüm oranlarını ve mod şekillerini çıkarır. Özgün PyOMA'nın etkin biçimde bakımı yapılan ardılı. Python, MIT.
 - [koma](https://github.com/knutankv/koma#readme) - Gerçek köprü ve inşaat yapısı izleme araştırmaları için geliştirilmiş ve orada kullanılan operasyonel modal analiz araç kutusu. Python, MIT.
-- [OpenModal](https://github.com/openmodal/OpenModal#readme) - Tam grafik arayüzlü, deneysel modal analiz için masaüstü uygulaması. 2021'den beri etkin bakımı yapılmıyor, ancak hâlâ az sayıdaki eksiksiz açık kaynak deneysel modal analiz aracından biri. Python, GPL-3.0.
 - [SDyPy](https://github.com/sdypy/sdypy#readme) - Python'da yapı dinamiği için çatı paket, modal analiz, frekans tepkisi ve uyarım araçlarını tek ad alanında toplar. Python, MIT.
 - [pyEMA](https://github.com/ladisk/pyEMA#readme) - Ölçülmüş frekans tepki fonksiyonlarından LSCF ve LSFD yöntemleriyle deneysel ve operasyonel modal analiz. Python, MIT.
 - [pyidi](https://github.com/ladisk/pyidi#readme) - Yüksek hızlı kamera görüntülerinden yer değiştirmeleri belirler, yapıların kamera tabanlı titreşim ölçümü için bir temel. Python, MIT.
-- [structural_health_monitoring](https://github.com/MarcoParola/structural_health_monitoring#readme) - Nesnelerin interneti sensör verisi ve makine öğrenmesiyle titreşim tabanlı yapısal hasar konumlandırma, otokodlayıcı ve evrişimli modeller içerir. Python, MIT.
 - [FAT-SM](https://github.com/FAT-SM/App#readme) - Yapı izleme için yorulma değerlendirme aracı, gerilme zaman verisini işler, rainflow çevrim sayımı, Miner kuralıyla hasar birikimi ve kalan yorulma ömrü tahmini yapar. C++, GPL-3.0.
 - [munich-bridge-data](https://github.com/imcs-compsim/munich-bridge-data#readme) - Gerçek bir test köprüsünün sensör verisi için görselleştirme ve analiz rutinleri, örnek ivme, birim şekil değiştirme, kuvvet ve eğim ölçümleri ile ön işleme araçları içerir. Python, MIT.
 - [BridgeScan-SHM](https://github.com/okimsz/BridgeScan-SHM#readme) - Gerçek zamanlı köprü yapı sağlığı izleme paneli, telemetri alımı, anomali tespiti, geçmiş sensör verisi saklama, WebSocket uyarıları ve uç cihazda çıkarım hattı içerir. README dosyasında MIT yazıyor ancak lisans dosyası yok. TypeScript, MIT.
@@ -175,7 +179,6 @@ Bu bölüm listenin geri kalanına göre hâlâ zayıf. Bakımı yapılan, belge
 
 ## Yapay zeka ve makine öğrenmesi
 
-- [xView2 baseline](https://github.com/DIUx-xView/xView2_baseline#readme) - xView2 bina hasar değerlendirme yarışması için afet öncesi ve sonrası uydu görüntülerini kullanan temel konumlandırma ve hasar sınıflandırma modelleri. Python, BSD-3-Clause.
 - [BRAILS++](https://github.com/NHERI-SimCenter/BrailsPlusPlus#readme) - Derin öğrenmeyle uydu ve sokak düzeyi görüntülerden bölgesel bina ve altyapı envanterleri oluşturan NHERI SimCenter çatısı. Python, BSD-3-Clause.
 - [RoadDamageDetector](https://github.com/sekilab/RoadDamageDetector#readme) - Birkaç ülkeden yol hasarı veri setleri ve akıllı telefon görüntülerinde çatlak ve çukur tespiti için eğitilmiş modeller. Python, MIT.
 - [segment-geospatial](https://github.com/opengeos/segment-geospatial#readme) - Segment Anything Model'i uydu ve hava görüntülerine uygular, binaları, yolları ve diğer nesneleri çıkarmak için kullanışlıdır. Python, MIT.
@@ -218,8 +221,6 @@ Bu bölüm listenin geri kalanına göre hâlâ zayıf. Bakımı yapılan, belge
 - [Automating GIS Processes](https://github.com/Automating-GIS-processes/site#readme) - Helsinki Üniversitesi'nin Python ile coğrafi analiz dersi, dersler ve alıştırmalar not defteri olarak sunulur. MIT.
 - [Geocomputation with Python](https://github.com/geocompx/geocompy#readme) - Python'da vektör ve raster coğrafi veriyle çalışma üzerine açık kitap. Yalnızca ticari olmayan kullanım. CC-BY-NC-SA-4.0.
 - [OpenSeesPy-Tutorials](https://github.com/Ashim-Paudel/OpenSeesPy-Tutorials#readme) - Yapı dinamiği ve deprem mühendisliği için belgelenmiş Python eğitimleri, özdeğer ve modal analizi, zaman tanım alanında analizi, itme analizini, doğrusal olmayan analizi ve yapısal modellemeyi kapsar. MIT.
-- [Response_spectra](https://github.com/lviens/Response_spectra#readme) - Deprem yer hareketi kayıtlarından tepki spektrumu hesaplamak için Python ve MATLAB örnekleri, 2011 Tohoku-Oki depreminin gerçek KiK-net verisini içerir. MIT.
-- [ifcopenshell-notebooks](https://github.com/jakob-beetz/ifcopenshell-notebooks#readme) - IfcOpenShell ile IFC işlemeyi öğrenmek için etkileşimli Jupyter not defterleri, IFC belgelerini, model oluşturma ve değiştirmeyi, içe ve dışa aktarmayı ve IFC'nin iç yapısını kapsar. MIT.
 
 Deprem mühendisliği, yapı dinamiği ve BIM için açık ders malzemesi burada hâlâ gelişiyor. Belgelenmiş, açık lisanslı bir kaynak biliyorsanız pull request'ler memnuniyetle karşılanır.
 
@@ -230,13 +231,10 @@ Türkiye'deki açık kaynak inşaat ve altyapı mühendisliği çalışmaları h
 - [Turkiye Deprem Verisi](https://github.com/Ayberkrk/turkiye-deprem-verisi#readme) - Türkiye için gerçek dalga formları ve yer hareketi parametreleriyle (PGA, PGV, Vs30) derlenmiş açık deprem veri seti, canlı uyarı için değil tekrarlanabilir sismik araştırma için hazırlanmıştır. Python, MIT.
 - [turkiye-heat-risk](https://github.com/Ayberkrk/turkiye-heat-risk#readme) - Landsat yer yüzey sıcaklığını, OpenStreetMap yol ağını ve demografik veriyi sokak düzeyinde bir sıcaklık duyarlılık indeksinde birleştiren, kentten bağımsız ve tekrarlanabilir kentsel sıcaklık riski iş akışı. Şu an Izmir, Eskisehir ve Sanliurfa destekleniyor. Python, MIT.
 - [cauren](https://github.com/Ayberkrk/cauren#readme) - İnşaat altyapısında anomali tespitini fizik tabanlı akıl yürütmeyle birleştiren açıklanabilir risk tanılaması, gerçek FHWA köprü denetim verisiyle eğitilmiştir. Python, Apache-2.0.
-- [afet-org](https://github.com/acikyazilimagi/afet-org#readme) - Şubat 2023 depremlerine verilen en büyük sivil teknoloji yanıtı olan [acikyazilimagi](https://github.com/acikyazilimagi) organizasyonunun parçası. Deprem yardım lojistiği, ihtiyaç eşleştirme ve gönüllü koordinasyonunu kapsayan onlarca depo. Yapı mühendisliğinden çok afet müdahale araçları, ancak bir Türkiye depreminden çıkan en büyük ve en etkin açık kaynak kümesi. Apache-2.0.
 - [AFAD TADAS EQ Record Processing](https://github.com/DemirAydin/AFAD-TADAS-EQ-Record-Processing#readme) - AFAD'ın Türkiye İvme Veri Tabanı ve Analiz Sistemi'nden (TADAS) kuvvetli yer hareketi kayıtlarını işler. Türkiye'nin açık sismik verisinin gerçekten mühendislik odaklı bir kullanımı. Python, MIT.
-- [TSC2018_Design](https://github.com/muhammedsural/TSC2018_Design#readme) - Türkiye Bina Deprem Yönetmeliği (TBDY 2018) ve TS500 için Python paketi, tasarım spektrumlarını, sargılı beton modellerini ve kolon sargı donatısı tasarımını kapsar. Son güncelleme 2024. Python, MIT.
 - [sap2000-tbdy2018](https://github.com/krmsari/sap2000-tbdy2018#readme) - TS500 ve TBDY 2018'e uygun parametrik SAP2000 modelleri üreten açık kaynak Windows uygulaması. Araç açık, SAP2000'in kendisi ticaridir. C#, MIT.
 - [2023-Turkey-EQ](https://github.com/yunjunz/2023-Turkey-EQ#readme) - 2023 Kahramanmaraş depreminin ALOS-2, LuTan-1 ve Sentinel-1 radar görüntülerinden elde edilen kosismik yer deformasyonu için not defterleri ve veri. Python, Apache-2.0.
 - [kandilli-rasathanesi-api](https://github.com/orhanayd/kandilli-rasathanesi-api#readme) - Kandilli Rasathanesi ve AFAD deprem verisini gerçek zamanlı akışlar, GeoJSON çıktısı ve kente veya yakınlığa göre süzmeyle birleştiren ücretsiz, etkin bakımı yapılan API. Çok sayıdaki AFAD ve Kandilli veri sarmalayıcısı arasında en bakımlı olanı. Kaynak kodu, izinsiz ticari kullanımı yasaklayan özel bir lisansla herkese açık. JavaScript, Custom.
-- [tdvms_py](https://github.com/rdno/tdvms_py#readme) - AFAD'ın TDVMS ağından sürekli sismik dalga formu verisi istemek için küçük bir Python betiği, sismoloji ve saha tepkisi araştırmaları için yapı taşı olarak kullanışlıdır. Python, GPL-3.0.
 
 ## Benzer awesome listeleri
 
@@ -258,3 +256,7 @@ Katkıda bulunan herkese teşekkürler:
 </a>
 
 Nereden başlayacağınızı mı arıyorsunuz? [Başlangıç için uygun issue'lar](https://github.com/Ayberkrk/awesome-digital-civil-engineering/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) daha fazla girdiye ihtiyaç duyan bölümleri listeliyor.
+
+## Dipnotlar
+
+Artık bakımı yapılmayan ama kendi alanında hâlâ faydalı kaynak olan projeler [unmaintained.tr.md](unmaintained.tr.md) dosyasında ayrıca listelenir.
