@@ -52,6 +52,7 @@ English | [Türkçe](README.tr.md)
 - [AgentFEM](https://github.com/haoming-luo/agentfem#readme) - FEniCSx-based finite element workflows for structural, thermal and vibration analysis, with editable Python models, pre-run checks and recorded results. Its command-line interface supports both researchers and AI agents; computation requires a local scientific runtime. Python, Apache-2.0.
 - [Kratos Multiphysics](https://github.com/KratosMultiphysics/Kratos#readme) - Parallel multiphysics framework from CIMNE with structural, geomechanics, fluid and fluid structure interaction applications. C++, BSD-4-Clause.
 - [XC](https://github.com/xcfem/xc#readme) - Finite element package written specifically for civil engineering structures, with code checking routines for concrete and steel members. C++, GPL-3.0.
+- [UQpy](https://github.com/SURGroup/UQpy#readme) - Uncertainty quantification and reliability analysis library with Monte Carlo sampling and first-order reliability methods. Python, MIT.
 
 ## Design Codes and Calculation Tools
 
