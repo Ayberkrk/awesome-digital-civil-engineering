@@ -67,3 +67,4 @@ xeokit/xeokit-sdk                             language  JavaScript
 eclipse-sumo/sumo                             language  C++
 buildingSMART/IFC4.x-development              language  none
 acikyazilimagi/afet-org                       language  none
+openturns/openturns                           license   LGPL-3.0-or-later

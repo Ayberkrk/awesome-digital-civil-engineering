@@ -53,6 +53,7 @@ English | [Türkçe](README.tr.md)
 - [Kratos Multiphysics](https://github.com/KratosMultiphysics/Kratos#readme) - Parallel multiphysics framework from CIMNE with structural, geomechanics, fluid and fluid structure interaction applications. C++, BSD-4-Clause.
 - [XC](https://github.com/xcfem/xc#readme) - Finite element package written specifically for civil engineering structures, with code checking routines for concrete and steel members. C++, GPL-3.0.
 - [UQpy](https://github.com/SURGroup/UQpy#readme) - Uncertainty quantification and reliability analysis library with Monte Carlo sampling and first-order reliability methods. Python, MIT.
+- [OpenTURNS](https://github.com/openturns/openturns#readme) - C++ library with Python bindings for uncertainty, sensitivity and reliability analysis, including FORM and SORM. C++, LGPL-3.0-or-later.
 
 ## Design Codes and Calculation Tools
 
@@ -114,7 +115,7 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [FreeCAD](https://github.com/FreeCAD/FreeCAD#readme) - Parametric 3D modeler with built in BIM and FEM workbenches and a full Python API. C++, LGPL-2.1.
 - [CadQuery](https://github.com/CadQuery/cadquery#readme) - Python framework for scripting parametric CAD models on the Open CASCADE kernel. Python, Apache-2.0.
 - [LibreCAD](https://github.com/LibreCAD/LibreCAD#readme) - 2D CAD application for drafting that reads and writes DXF. C++, GPL-2.0.
--  [Structural CAD Analyzer (SCA)](https://github.com/serhanapak/pafta_araci#readme) - Desktop tool that flags candidate columns, shear walls, beams, and grid axes in structural DWG/DXF drawings without editing the source file. Python, MIT.
+- [Structural CAD Analyzer (SCA)](https://github.com/serhanapak/pafta_araci#readme) - Desktop tool that flags candidate columns, shear walls, beams, and grid axes in structural DWG/DXF drawings without editing the source file. Python, MIT.
 
 ## Digital Twins
 
