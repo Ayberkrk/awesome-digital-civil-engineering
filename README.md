@@ -114,6 +114,7 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [FreeCAD](https://github.com/FreeCAD/FreeCAD#readme) - Parametric 3D modeler with built in BIM and FEM workbenches and a full Python API. C++, LGPL-2.1.
 - [CadQuery](https://github.com/CadQuery/cadquery#readme) - Python framework for scripting parametric CAD models on the Open CASCADE kernel. Python, Apache-2.0.
 - [LibreCAD](https://github.com/LibreCAD/LibreCAD#readme) - 2D CAD application for drafting that reads and writes DXF. C++, GPL-2.0.
+-  [Structural CAD Analyzer (SCA)](https://github.com/serhanapak/pafta_araci#readme) - Desktop tool that flags candidate columns, shear walls, beams, and grid axes in structural DWG/DXF drawings without editing the source file. Python, MIT.
 
 ## Digital Twins
 
