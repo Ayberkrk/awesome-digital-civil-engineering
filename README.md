@@ -184,7 +184,7 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [RoadDamageDetector](https://github.com/sekilab/RoadDamageDetector#readme) - Road damage datasets from several countries with trained detection models for cracks and potholes in smartphone imagery. Python, MIT.
 - [segment-geospatial](https://github.com/opengeos/segment-geospatial#readme) - Applies the Segment Anything Model to satellite and aerial imagery, useful for extracting buildings, roads and other features. Python, MIT.
 - [DeepXDE](https://github.com/lululxvi/deepxde#readme) - Library for physics informed neural networks and operator learning, used for surrogate modeling of mechanics problems. Python, LGPL-2.1.
-- [au-construction-ai-estimator](https://github.com/jeremy665/au-construction-ai-estimator#readme) - Zero-dependency CLI and ES module for Australian civil and construction tender quoting readiness, supplier price-drift margin-leakage checks, 10% GST and retention splits, and ATO Mod-89 subcontractor ABN/licence gates, with a 59-site benchmark. JavaScript, MIT.
+- [au-construction-ai-estimator](https://github.com/jeremy665/au-construction-ai-estimator#readme) - Zero-dependency CLI and ES module for Australian civil and construction tender quoting readiness, supplier price-drift margin-leakage calculations, 10% GST and retention splits, ATO Mod-89 ABN checksum validation, and licence/insurance comparisons against supplied expiry dates, with a 59-site benchmark. JavaScript, MIT.
 
 ## Climate and Resilience
 
