@@ -126,6 +126,7 @@ This category is still thin compared to the rest of the list. If you know of a m
 
 ## Point Clouds and Photogrammetry
 
+- [CADground](https://github.com/flatlogic/cadground#readme) - Gives AI agents a virtual drone and tools to inspect and measure captured buildings and infrastructure, then reconstruct editable CAD geometry from the scan. TypeScript, GPL-3.0-only.
 - [OpenDroneMap](https://github.com/OpenDroneMap/ODM#readme) - Command line toolkit that turns drone imagery into orthophotos, point clouds, textured meshes and elevation models. Python, AGPL-3.0.
 - [WebODM](https://github.com/WebODM/WebODM#readme) - Web interface and API for OpenDroneMap for managing projects and processing tasks. Python, AGPL-3.0.
 - [OpenSfM](https://github.com/mapillary/OpenSfM#readme) - Structure from motion library that reconstructs camera poses and 3D scenes from overlapping images. Python, BSD-2-Clause.
