@@ -137,6 +137,7 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [CloudCompare](https://github.com/CloudCompare/CloudCompare#readme) - Desktop application for point cloud and mesh processing, widely used for cloud to cloud comparison and deformation measurement. C++, GPL-2.0-or-later.
 - [py4dgeo](https://github.com/3dgeo-heidelberg/py4dgeo#readme) - Library for change analysis between epochs of topographic point clouds, including the M3C2 distance method used in landslide and erosion monitoring. Python, MIT.
 - [Potree](https://github.com/potree/potree#readme) - WebGL renderer for very large point clouds in the browser. JavaScript, BSD-2-Clause.
+- [CADground](https://github.com/flatlogic/cadground#readme) - Gives AI agents a virtual drone and tools to inspect and measure captured buildings and infrastructure, then reconstruct editable CAD geometry from the scan. TypeScript, GPL-3.0-only.
 
 ## Geospatial and Remote Sensing
 
