@@ -48,7 +48,7 @@ insarlab/MintPy                               license   GPL-3.0-or-later
 isce-framework/isce3                          license   Apache-2.0
 
 # CADground declares GPL-3.0-only in package.json and README; GitHub reports GPL-3.0.
-flatlogic/cadground                          license   GPL-3.0-only
+flatlogic/cadground                           license   GPL-3.0-only
 
 # Primary language reported by GitHub is notebooks, docs or assets, not the code people use.
 connorferster/handcalcs                       language  Python
