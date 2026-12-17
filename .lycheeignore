@@ -1,3 +1,7 @@
 # FHWA LTPP InfoPave has been timing out from CI since 2026-12-01.
 # Remove this entry once https://infopave.fhwa.dot.gov/ responds again.
 ^https://infopave\.fhwa\.dot\.gov
+
+# FHWA National Bridge Inventory downloads have been timing out from CI since 2026-12-17.
+# Remove this entry once https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm responds again.
+^https://www\.fhwa\.dot\.gov/bridge/nbi/
