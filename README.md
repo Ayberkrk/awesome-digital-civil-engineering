@@ -211,10 +211,12 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [xBD](https://xview2.org/) - Satellite image pairs from before and after disasters with building damage labels, the dataset behind the xView2 challenge.
 - [SDNET2018](https://digitalcommons.usu.edu/all_datasets/48/) - Over 56,000 annotated images of cracked and intact concrete bridge decks, walls and pavements.
 - [OpenTopography](https://opentopography.org/) - Portal for high resolution topography, hosts lidar point clouds and global elevation models.
+-  [Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer#readme) - Free 1,000-record sample of official Tokyo 23-ward used-condominium transaction prices from Japan's MLIT, with Python analysis code for ward-level price-per-square-metre comparisons. PDL-1.0.
 
 ## Learning Resources
 
-- [MUDE](https://github.com/TUDelft-MUDE/book#readme) - Open textbook for Modelling, Uncertainty and Data for Engineers, a core module of the civil engineering and geosciences master programs at TU Delft. Covers numerical modeling, probability, reliability and data analysis with worked Python examples. CC-BY-4.0.
+- [MUDE](https://github.com/TUDelft-MUDE/book#readme) - Open textbook for Modelling, Uncertainty and Data for Engineers, a core module of the civil engineering and geosciences master programs at TU Delft.
+- Covers numerical modeling, probability, reliability and data analysis with worked Python examples. CC-BY-4.0.
 - [comet-fenicsx](https://github.com/bleyerj/comet-fenicsx#readme) - Numerical tours of computational mechanics with FEniCSx, worked examples from linear elasticity, beams and plates to plasticity, buckling and dynamics. CC-BY-SA-4.0.
 - [CE394M](https://github.com/kks32-courses/ce394m#readme) - Notebooks for the UT Austin course on advanced analysis in geotechnical engineering, covering the finite element method, constitutive models and consolidation. CC-BY-SA-4.0.
 - [soil_mechanics](https://github.com/AppliedMechanics-EAFIT/soil_mechanics#readme) - Notes and interactive notebooks for the undergraduate soil mechanics course at EAFIT University, organized as a Jupyter Book. In Spanish. MIT.
