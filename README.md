@@ -109,7 +109,6 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [Speckle](https://github.com/specklesystems/speckle-server#readme) - Open source data platform for AEC interoperability, streams geometry and data between design tools in real time, often described as version control for BIM. Two server modules are under a separate enterprise license. TypeScript, Apache-2.0.
 - [BHoM](https://github.com/BHoM/BHoM#readme) - Buildings and Habitats object Model, a shared data schema and set of adapters that connect structural, environmental and BIM software. C#, LGPL-3.0.
 - [topologicpy](https://github.com/wassimj/topologicpy#readme) - Spatial modeling library that represents buildings as topological cells, faces and graphs for analysis. Python, LGPL-3.0.
-- [DatumGuard](https://github.com/tjwnsdhfz/datumguard#readme) - Screens IFC4 model revisions for objects that may obstruct maintenance access. Reports overlapping bounding boxes by GlobalId pair. Python, MIT.
 
 ## CAD and Parametric Modeling
 
@@ -117,6 +116,7 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [CadQuery](https://github.com/CadQuery/cadquery#readme) - Python framework for scripting parametric CAD models on the Open CASCADE kernel. Python, Apache-2.0.
 - [LibreCAD](https://github.com/LibreCAD/LibreCAD#readme) - 2D CAD application for drafting that reads and writes DXF. C++, GPL-2.0.
 - [Structural CAD Analyzer (SCA)](https://github.com/serhanapak/pafta_araci#readme) - Desktop tool that flags candidate columns, shear walls, beams, and grid axes in structural DWG/DXF drawings without editing the source file. Python, MIT.
+- [DatumGuard](https://github.com/tjwnsdhfz/datumguard#readme) - Reopens generated DXF and STEP files with an independent reader and checks their geometry against versioned design requirements before export. Aimed at AI assisted CAD workflows, and not a substitute for structural or code compliance review. Python, MIT.
 
 ## Digital Twins
 
