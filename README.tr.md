@@ -54,6 +54,8 @@ Bu dosya [README.md](README.md) dosyasının çevirisidir. İkisi arasında fark
 - [AgentFEM](https://github.com/haoming-luo/agentfem#readme) - Yapısal, ısıl ve titreşim analizleri için FEniCSx tabanlı sonlu eleman iş akışları; düzenlenebilir Python modelleri, çalıştırma öncesi kontroller ve kayıt altına alınan sonuçlar sunar. Komut satırı arayüzü hem araştırmacıları hem de yapay zeka ajanlarını destekler; hesaplama için yerel bir bilimsel çalışma ortamı gerekir. Python, Apache-2.0.
 - [Kratos Multiphysics](https://github.com/KratosMultiphysics/Kratos#readme) - CIMNE tarafından geliştirilen paralel çoklu fizik çatısı, yapısal, jeomekanik, akışkan ve akışkan yapı etkileşimi uygulamalarıyla. C++, BSD-4-Clause.
 - [XC](https://github.com/xcfem/xc#readme) - Özellikle inşaat mühendisliği yapıları için yazılmış sonlu eleman paketi, beton ve çelik elemanlar için yönetmelik kontrol rutinleri içerir. C++, GPL-3.0.
+- [UQpy](https://github.com/SURGroup/UQpy#readme) - Monte Carlo örneklemesi ve birinci mertebe güvenilirlik yöntemleri içeren belirsizlik ölçümü ve güvenilirlik analizi kütüphanesi. Python, MIT.
+- [OpenTURNS](https://github.com/openturns/openturns#readme) - FORM ve SORM dahil belirsizlik, duyarlılık ve güvenilirlik analizi için Python bağlamaları olan C++ kütüphanesi. C++, LGPL-3.0-or-later.
 
 ## Tasarım yönetmelikleri ve hesap araçları
 
@@ -115,6 +117,9 @@ Bu bölüm listenin geri kalanına göre hâlâ zayıf. Bakımı yapılan, belge
 - [FreeCAD](https://github.com/FreeCAD/FreeCAD#readme) - Yerleşik BIM ve sonlu eleman çalışma tezgahları ve eksiksiz bir Python arayüzü olan parametrik 3B modelleyici. C++, LGPL-2.1.
 - [CadQuery](https://github.com/CadQuery/cadquery#readme) - Open CASCADE çekirdeği üzerinde parametrik CAD modellerini betiklemek için Python çatısı. Python, Apache-2.0.
 - [LibreCAD](https://github.com/LibreCAD/LibreCAD#readme) - DXF okuyup yazan, teknik çizim için 2B CAD uygulaması. C++, GPL-2.0.
+- [Structural CAD Analyzer (SCA)](https://github.com/serhanapak/pafta_araci#readme) - Yapısal DWG/DXF çizimlerinde aday kolonları, perde duvarları, kirişleri ve aks çizgilerini kaynak dosyayı değiştirmeden işaretleyen masaüstü aracı. Python, MIT.
+- [DatumGuard](https://github.com/tjwnsdhfz/datumguard#readme) - Üretilen DXF ve STEP dosyalarını bağımsız bir okuyucuyla yeniden açıp, dışa aktarmadan önce geometrilerini sürümlenmiş tasarım gereksinimlerine göre denetler. Yapay zeka destekli CAD iş akışlarına yöneliktir; yapısal ya da yönetmelik uygunluk denetiminin yerini tutmaz. Python, MIT.
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad#readme) - Gauss-Newton duvar kısıt çözücüsü, görüntü destekli eskiz izleme ve DXF, OBJ, STL ile ölçekli pafta PDF dışa aktarımı sunan, tarayıcı tabanlı 2B ve 3B çok katlı kat planı CAD editörü. Yapısal mühendislik ya da yönetmelik uygunluk denetimine değil, kavramsal mimari yerleşime odaklanır. Svelte, AGPL-3.0.
 
 ## Dijital ikizler
 
@@ -136,6 +141,7 @@ Bu bölüm listenin geri kalanına göre hâlâ zayıf. Bakımı yapılan, belge
 - [CloudCompare](https://github.com/CloudCompare/CloudCompare#readme) - Nokta bulutu ve ağ modeli işleme için masaüstü uygulaması, buluttan buluta karşılaştırma ve deformasyon ölçümünde yaygın biçimde kullanılır. C++, GPL-2.0-or-later.
 - [py4dgeo](https://github.com/3dgeo-heidelberg/py4dgeo#readme) - Topografik nokta bulutlarının farklı zamanlardaki ölçümleri arasında değişim analizi için kütüphane, heyelan ve erozyon izlemede kullanılan M3C2 mesafe yöntemini içerir. Python, MIT.
 - [Potree](https://github.com/potree/potree#readme) - Tarayıcıda çok büyük nokta bulutları için WebGL görüntüleyici. JavaScript, BSD-2-Clause.
+- [CADground](https://github.com/flatlogic/cadground#readme) - Yapay zeka ajanlarına sanal bir drone ve taranmış bina ile altyapıları inceleyip ölçme araçları verir, ardından taramadan düzenlenebilir CAD geometrisi üretir. TypeScript, GPL-3.0-only.
 
 ## Coğrafi bilgi sistemleri ve uzaktan algılama
 
@@ -200,6 +206,7 @@ Bu bölüm listenin geri kalanına göre hâlâ zayıf. Bakımı yapılan, belge
 - [Open Buildings](https://sites.research.google/gr/open-buildings/) - Afrika, Güney ve Güneydoğu Asya, Latin Amerika ve Karayipler için güven puanlı bina oturum alanları.
 - [Overture Maps](https://github.com/OvertureMaps/data#readme) - Bulut yerel biçimlerde binalar, ulaşım ağları, yerler ve idari sınırlar içeren açık harita verisi. MIT.
 - [GEM Global Exposure Model](https://github.com/gem/global_exposure_model#readme) - Sismik risk değerlendirmesi için derlenmiş, ülke düzeyinde bina sayıları, yenileme maliyetleri ve yapısal sınıflar. Yalnızca ticari olmayan kullanım. CC-BY-NC-SA-4.0.
+- [US Water Damage, Hard-Freeze Pipe Risk & FEMA Flood Claims Dataset](https://github.com/founden-bot/us-water-damage-freeze-data#readme) - ABD'deki 2.808 şehir ve kasaba için şehir düzeyinde sert don normalleri, konut yaşı ve bölgesel fiyat verileri ile eyalet düzeyinde ayrı bir FEMA NFIP sel hasar talepleri veri seti. CC-BY-4.0.
 - [GEM Global Active Faults](https://github.com/GEMScienceTools/gem-global-active-faults#readme) - Kayma hızı ve kinematik özniteliklerle uyumlaştırılmış küresel diri fay izleri veritabanı. CC-BY-SA-4.0.
 - [STEAD](https://github.com/smousavi05/STEAD#readme) - Stanford Earthquake Dataset, deprem ve gürültü tespiti araştırmaları için etiketlenmiş bir milyondan fazla sismik dalga formu örneği. CC-BY-4.0.
 - [Engineering Strong Motion Database](https://esm-db.eu/) - Avrupa ve Orta Doğu'daki depremler için işlenmiş kuvvetli yer hareketi dalga formları ve üst verisi.
