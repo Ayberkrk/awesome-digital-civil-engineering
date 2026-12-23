@@ -62,6 +62,7 @@ English | [Türkçe](README.tr.md)
 - [handcalcs](https://github.com/connorferster/handcalcs#readme) - Renders Python calculations as LaTeX with the symbolic formula, substituted values and result, the way a hand calculation sheet reads. Python, Apache-2.0.
 - [forallpeople](https://github.com/connorferster/forallpeople#readme) - SI units library for engineering calculations that keeps units attached to values and simplifies them automatically. Python, Apache-2.0.
 - [efficalc](https://github.com/youandvern/efficalc#readme) - Writes structural calculation reports from plain Python, with inputs, assumptions and checks laid out for review. Python, MIT.
+- [Steel Weight Calculator](https://github.com/ultratechai/steel-weight-calculator#readme) - Single-page browser calculator for structural steel weights: EN IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars at 7850 kg/m³, with a running list, total tonnage and CSV export. Intended for quick estimates; values are nominal. HTML, MIT.
 
 ## Earthquake Engineering
 
