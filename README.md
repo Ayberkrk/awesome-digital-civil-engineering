@@ -226,6 +226,7 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [Automating GIS Processes](https://github.com/Automating-GIS-processes/site#readme) - University of Helsinki course on geospatial analysis in Python, with lessons and exercises as notebooks. MIT.
 - [Geocomputation with Python](https://github.com/geocompx/geocompy#readme) - Open book on working with vector and raster geographic data in Python. Noncommercial use only. CC-BY-NC-SA-4.0.
 - [OpenSeesPy-Tutorials](https://github.com/Ashim-Paudel/OpenSeesPy-Tutorials#readme) - Documented Python tutorials for structural dynamics and earthquake engineering, covering eigen/modal analysis, time-history analysis, pushover, nonlinear analysis and structural modeling. MIT.
+- [Structural Model Checks](https://github.com/sharifpr-ir/structural-model-checks#readme) - Verification set of twelve small structures with closed-form results for forces, deflections, critical loads and frequencies, plus advice on tracing a mismatch in commercial or open source software. Guide in English and Persian. MIT.
 
 Open course material for earthquake engineering, structural dynamics and BIM is still growing here. If you know of a documented, openly licensed resource, pull requests are welcome.
 
