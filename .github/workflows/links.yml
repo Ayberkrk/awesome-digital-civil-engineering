@@ -14,10 +14,13 @@ permissions:
 jobs:
   markdown-links:
     runs-on: ubuntu-latest
+    outputs:
+      exit_code: ${{ steps.links.outputs.exit_code }}
     steps:
       - uses: actions/checkout@v7
 
       - name: Check Markdown links
+        id: links
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
@@ -25,4 +28,39 @@ jobs:
             --max-retries 3
             --retry-wait-time 2
             './**/*.md'
-          fail: true
+          fail: ${{ github.event_name != 'schedule' }}
+          output: lychee/out.md
+
+      - name: Save the weekly link report
+        if: github.event_name == 'schedule'
+        uses: actions/upload-artifact@v7
+        with:
+          name: link-report
+          path: lychee/out.md
+          if-no-files-found: error
+          retention-days: 1
+
+  report-links:
+    needs: markdown-links
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: link-report
+          path: lychee
+
+      - name: Open, update or close the broken links report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXIT_CODE: ${{ needs.markdown-links.outputs.exit_code }}
+        run: |
+          # Lychee returns 2 for broken links. A checker error must not change the issue.
+          case "$EXIT_CODE" in
+            0|2) scripts/report_issue.sh "Broken links report" "$EXIT_CODE" lychee/out.md ;;
+            *) echo "Unexpected lychee exit code: $EXIT_CODE" >&2; exit 1 ;;
+          esac
