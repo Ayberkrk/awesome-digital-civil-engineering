@@ -109,6 +109,8 @@ This category is still thin compared to the rest of the list. If you know of a m
 - [Speckle](https://github.com/specklesystems/speckle-server#readme) - Open source data platform for AEC interoperability, streams geometry and data between design tools in real time, often described as version control for BIM. Two server modules are under a separate enterprise license. TypeScript, Apache-2.0.
 - [BHoM](https://github.com/BHoM/BHoM#readme) - Buildings and Habitats object Model, a shared data schema and set of adapters that connect structural, environmental and BIM software. C#, LGPL-3.0.
 - [topologicpy](https://github.com/wassimj/topologicpy#readme) - Spatial modeling library that represents buildings as topological cells, faces and graphs for analysis. Python, LGPL-3.0.
+- [VAClash Box Index](https://github.com/ALEX2823612312/vaclash-box-index#readme) - Indexes 3D bounding boxes to shortlist pairs of building components for clash or clearance checks. C#, GPL-3.0.
+- [VABimAI Geometry](https://github.com/ALEX2823612312/vabimai-geometry#readme) - Computes the volume removed by a cut in a beam or panel by splitting the remaining solid into convex pieces. C#, GPL-3.0.
 
 ## CAD and Parametric Modeling
 
